@@ -5,7 +5,7 @@ import { Copy, Check } from 'lucide-react'
 
 export function ContractBox() {
   const [copied, setCopied] = useState(false)
-  const contractAddress = '123456789pump'
+  const contractAddress = '1234567pump'
 
   const handleCopy = () => {
     navigator.clipboard.writeText(contractAddress)
