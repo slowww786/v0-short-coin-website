@@ -2,16 +2,8 @@
 
 import Image from 'next/image'
 import { ContractBox } from './contract-box'
-import { useEffect, useState } from 'react'
 
 export function Hero() {
-  const [isLoading, setIsLoading] = useState(true)
-
-  useEffect(() => {
-    const timer = setTimeout(() => setIsLoading(false), 2000)
-    return () => clearTimeout(timer)
-  }, [])
-
   return (
     <section
       id="home"
@@ -55,9 +47,8 @@ export function Hero() {
           </div>
         </div>
 
-        {/* Loading Text Effect */}
-        <div className={`min-h-16 md:min-h-20 flex items-center justify-center transition-opacity duration-700 ${isLoading ? 'opacity-0' : 'opacity-100'
-          }`}>
+        {/* Main Tagline */}
+        <div className="min-h-16 md:min-h-20 flex items-center justify-center">
           <p
             className="text-xs md:text-lg lg:text-2xl
              text-red-500
